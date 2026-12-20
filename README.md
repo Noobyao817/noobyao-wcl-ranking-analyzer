@@ -1,6 +1,6 @@
 # Noobyao's WCL Ranking Analyzer
 
-
+[English](#english) · [简体中文](#简体中文)
 ## 简体中文
 
 这是一款用于**魔兽世界时光服（Warcraft Logs Forever）**的团队战报分析工具。它会汇总报告中所有已击杀的首领，方便你查看全团表现、逐场对比队员，或查看某位玩家的战绩。Windows 桌面端会导出交互式 HTML 战报、Excel 工作簿和 JSON 备份。
@@ -160,6 +160,6 @@ To repair a saved report, choose **Import an older export** → select the full 
 
 This independent project includes the third-party Warlogger uploader. Its MIT license is included in `Noobyao_WCL\warlogger\LICENSE.txt`.
 
-[English](#english) · [简体中文](#简体中文)
+
 
 [English](#english) · [简体中文](#简体中文)
